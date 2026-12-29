@@ -1,0 +1,4 @@
+scene,first,last,duration_s,camera_and_action,physical_simulation,active_body,image_pattern,preview
+S01,1,96,4.0,揭盖移开并自然落位，旋环预转后推到金属管口。,盖体导向到侧面后于第 55 帧释放，圆柱碰撞壳与台面接触。,Drop | Reveal,04_render/S01/F_####.png,08_preview/S01/Preview.mp4
+S02,97,216,5.0,筒身轴向落座，镜头从旋环沿斜切膏体跟随旋升到日常展示高度。,导向筒与膏芯总成在第 107 帧释放后受限下降。底座和膏芯的精确螺旋联动另由动画驱动。,Guide · Twist unit,04_render/S02/F_####.png,08_preview/S02/Preview.mp4
+S03,217,336,5.0,三色同处一片连续深色台面，焦点从左到右，最后回到整组。,共同承托机构于第 223 帧释放并在下止点上落座。三支贴合台面同步移动。,Table | damper,04_render/S03/F_####.png,08_preview/S03/Preview.mp4
