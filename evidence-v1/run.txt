@@ -1,0 +1,53 @@
+--- cache.log ---
+AUDIT PASS S01 1 96 35 1 96 frames in memory (16 KiB). 5b2fdd7269d5d05528f788094d6a13cd38f45d6ae616fd9354aaeb76a20bc658
+AUDIT PASS S02 97 216 29 1 120 frames in memory (20 KiB). 5b2fdd7269d5d05528f788094d6a13cd38f45d6ae616fd9354aaeb76a20bc658
+AUDIT PASS S03 217 336 71 1 120 frames in memory (20 KiB). 5b2fdd7269d5d05528f788094d6a13cd38f45d6ae616fd9354aaeb76a20bc658
+Blender 4.3.2
+Read blend: "./clean/01_project/Rondo.blend"
+Blender quit
+--- stable1.log ---
+Opening margin [1, 0.03373777121305466]
+Travel PASS {'S01': {'products': 1, 'frames': 96, 'max_twist_height_error': 1.413567909391844e-07, 'min_radial_clearance': 0.006184, 'min_base_clearance': 0.071, 'min_projected_box_margin': -0.30705, 'height_range': [1.5319999, 1.6394]}, 'S02': {'products': 1, 'frames': 120, 'max_twist_height_error': 3.155678038879728e-07, 'min_radial_clearance': 0.006184, 'min_base_clearance': 0.1784, 'min_projected_box_margin': -0.92069, 'height_range': [1.6394, 2.0153]}, 'S03': {'products': 3, 'frames': 120, 'max_twist_height_error': 5.3811956224336654e-08, 'min_radial_clearance': 0.006184, 'min_base_clearance': 0.5543, 'min_projected_box_margin': 0.07219, 'height_range': [2.0153, 2.0153], 'contact_checks': 360, 'tabletop_clearance_below_BU': 1e-06}, 'scope': 'Axial bore and base clearances refer to the lipstick insert, in scene units. Negative crop margins are expected on S01/S02 macro shots. S03 measures all corners of enclosing boxes, not artistic legibility.'}
+Blender 4.3.2
+Read blend: "./clean/01_project/Rondo.blend"
+Blender quit
+--- stable2.log ---
+Opening margin [1, 0.03373777121305466]
+Travel PASS {'S01': {'products': 1, 'frames': 96, 'max_twist_height_error': 1.413567909391844e-07, 'min_radial_clearance': 0.006184, 'min_base_clearance': 0.071, 'min_projected_box_margin': -0.30705, 'height_range': [1.5319999, 1.6394]}, 'S02': {'products': 1, 'frames': 120, 'max_twist_height_error': 3.155678038879728e-07, 'min_radial_clearance': 0.006184, 'min_base_clearance': 0.1784, 'min_projected_box_margin': -0.92069, 'height_range': [1.6394, 2.0153]}, 'S03': {'products': 3, 'frames': 120, 'max_twist_height_error': 5.3811956224336654e-08, 'min_radial_clearance': 0.006184, 'min_base_clearance': 0.5543, 'min_projected_box_margin': 0.07219, 'height_range': [2.0153, 2.0153], 'contact_checks': 360, 'tabletop_clearance_below_BU': 1e-06}, 'scope': 'Axial bore and base clearances refer to the lipstick insert, in scene units. Negative crop margins are expected on S01/S02 macro shots. S03 measures all corners of enclosing boxes, not artistic legibility.'}
+Blender 4.3.2
+Read blend: "./clean/01_project/Rondo.blend"
+Blender quit
+--- vse.log ---
+EDIT 1 336 24
+[('S01', 'IMAGE', 1, 97, '//../04_render/S01/', 96), ('S02', 'IMAGE', 97, 217, '//../04_render/S02/', 120), ('S03', 'IMAGE', 217, 337, '//../04_render/S03/', 120)]
+Info: No missing files
+Blender 4.3.2
+Read blend: "./clean/05_edit/Assembly.blend"
+Blender quit
+--- master.json ---
+{
+    "programs": [
+    ],
+    "stream_groups": [
+    ],
+    "streams": [
+        {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "pix_fmt": "yuv420p",
+            "r_frame_rate": "24/1",
+            "avg_frame_rate": "24/1",
+            "start_time": "0.000000",
+            "duration": "14.000000",
+            "nb_read_frames": "336"
+        }
+    ],
+    "format": {
+        "duration": "14.000000"
+    }
+}
+--- frame223.log ---
+Saved: './evidence/test223/F_0223.png'
+Time: 00:08.94 (Saving: 00:01.21)
